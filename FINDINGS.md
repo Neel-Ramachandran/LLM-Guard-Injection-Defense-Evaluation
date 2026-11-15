@@ -2,8 +2,9 @@
 
 Notes from testing LLM Guard's prompt injection scanner
 (protectai/deberta-v3-base-prompt-injection-v2), plus the multi-scanner layering
-test. Everything here comes from the runs saved in `results/`. All runs were on
-GPU.
+test. Everything here comes from running scripts 01-06; only the threshold
+sweep (05) and multi-scanner toggle (06) runs have their output saved in
+`results/`. All runs were on GPU.
 
 ## 1. The scores are basically all-or-nothing
 
